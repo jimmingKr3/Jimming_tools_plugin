@@ -17,7 +17,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
-      "sha256": "b541df7fa336bd283cf09a889d30dbf1faca000e1d9927922cde5c7e3b5f71af",
+      "sha256": "aa774bccff9edd186d88ef151d668ebabb128cc5b65a0518519ea1674a0641eb",
       "size": 487056,
       "tags": [
         "二维码",
@@ -37,7 +37,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-timestamp-1.0.0.zip",
-      "sha256": "9f4b9e4597c2b192d236b84e03277882b12f4998ab4797d804c1a81ebf983b3a",
+      "sha256": "e108dce91522e617aecf1cad9417b02046c338dbbdbbfc66abcb3236d2e5fd05",
       "size": 34237,
       "tags": [
         "时间戳",
@@ -59,7 +59,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/json-editor-1.0.0.zip",
-      "sha256": "cf36a3a0eef32ee74b6bedffc5b20d4d3947b607daf00685ef1e72ba667a760d",
+      "sha256": "1c6bc42b61e0a6fdb2ea78e76f215a71eeb6e25405b31f51e417762552287e8e",
       "size": 187339,
       "tags": [
         "JSON",
@@ -78,7 +78,7 @@
         "clipboard"
       ],
       "downloadUrl": "plugins/uuid-gen-1.0.0.zip",
-      "sha256": "a976791018965bcb2a698ce986a30fb554ef97b3ad2baf978a9ae7a77451c341",
+      "sha256": "7a8f674ceb0016ff892c200d21ec04c873ca208429b353316b8ccd27c60c72c1",
       "size": 32182,
       "tags": [
         "UUID",
@@ -97,7 +97,7 @@
         "clipboard"
       ],
       "downloadUrl": "plugins/base64-codec-1.0.0.zip",
-      "sha256": "a1f0ea704c5ea6b41fe22afab689b39ea231fa38720bab82af4a22f819fc6b68",
+      "sha256": "0ec18673cae51f22a090afc8ce29598bbb4f4fc79ac0ceb3d5a482cb592f2181",
       "size": 32780,
       "tags": [
         "Base64",
