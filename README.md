@@ -5,18 +5,34 @@
 本仓库独立承载 Jimming Tools 的插件代码与插件市场发布物，主程序安装包不再内置任何插件：
 
 - `plugin-src/`：全部插件源码（Vue 3 + Vite）
-  - `builtin-qrcode`（二维码工具，关键词 `qr`）
-  - `builtin-timestamp`（时间戳转换，关键词 `ts`）
+  - `qrcode`（二维码工具，ID `builtin-qrcode`，关键词 `qr`）
+  - `ocr`（截图识字，ID `builtin-ocr`，关键词 `ocr`）
+  - `timestamp`（时间戳转换，ID `builtin-timestamp`，关键词 `ts`）
   - `json-editor`（JSON 编辑器，关键词 `json`）
   - `uuid-gen`（UUID 生成器，关键词 `uuid`）
   - `base64-codec`（Base64 编解码，关键词 `b64`）
-  - `demo-plugin`（最小可运行插件开发示例，关键词 `demo`，见 `plugin-src/demo/README.md`）
+  - `demo/`（最小可运行插件开发示例，关键词 `demo`，见 `plugin-src/demo/README.md`）
   - `shared/`：插件公共样式与 `window.jt` 类型封装
 - `scripts/build-plugins.mjs`：构建全部插件 → 打包 zip → 生成 `marketplace/catalog.json`
 - `scripts/create-plugin.mjs`：生成无需构建的原生 HTML/JS 插件脚手架
 - `marketplace/`：对外发布的插件市场目录
   - `catalog.json`：市场目录（`downloadUrl` 为相对路径，相对目录地址解析）
   - `plugins/<id>-<version>.zip`：插件压缩包
+
+## 插件列表
+
+以下列表与 [`marketplace/catalog.json`](marketplace/catalog.json) 保持一致（构建时自动生成）：
+
+| 插件 | ID | 关键词 | 说明 | 版本 | 默认安装 |
+| --- | --- | --- | --- | --- | --- |
+| 二维码工具 | `builtin-qrcode` | `qr` | 生成二维码，识别图片 / 剪贴板中的二维码 | 1.0.0 | ✅ |
+| 截图识字 | `builtin-ocr` | `ocr` | 框选屏幕区域或粘贴图片，离线识别中英文文字 | 1.0.0 | ✅ |
+| 时间戳转换 | `builtin-timestamp` | `ts` | Unix 时间戳与日期时间互转 | 1.0.0 | ✅ |
+| JSON 编辑器 | `json-editor` | `json` | 格式化、压缩、校验并定位错误行列，支持大整数与文件读写 | 1.0.0 | ✅ |
+| UUID 生成器 | `uuid-gen` | `uuid` | 批量生成 UUID v4，可切换大写与连字符并一键复制 | 1.0.0 | — |
+| Base64 编解码 | `base64-codec` | `b64` | UTF-8 文本与 Base64 互转，支持一键复制与交换 | 1.0.0 | — |
+
+另有 `plugin-src/demo/` 为最小可运行插件开发示例，随构建产出但不作为市场插件维护。
 
 ## 默认安装插件
 
