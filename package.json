@@ -1,0 +1,33 @@
+{
+  "name": "jimming-tools-plugin",
+  "version": "1.0.0",
+  "description": "Jimming Tools 插件仓库：默认插件源码、插件市场目录与 zip 发布物",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-plugins.mjs",
+    "build:plugins": "node scripts/build-plugins.mjs",
+    "new:plugin": "node scripts/create-plugin.mjs"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lint": "^6.9.8",
+    "@codemirror/search": "^6.7.3",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@lezer/highlight": "^1.2.5",
+    "codemirror": "^6.0.2",
+    "jsonc-parser": "^3.3.1",
+    "lossless-json": "^4.3.4",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.48",
+    "zxing-wasm": "^3.1.9"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "fflate": "^0.8.4",
+    "vite": "^8.4.6"
+  }
+}

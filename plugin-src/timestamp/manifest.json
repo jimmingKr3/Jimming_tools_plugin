@@ -1,0 +1,16 @@
+{
+  "manifestVersion": 1,
+  "id": "builtin-timestamp",
+  "name": "时间戳转换",
+  "version": "1.0.0",
+  "keyword": "ts",
+  "entry": "index.html",
+  "description": "Unix 时间戳与日期时间互转",
+  "author": "Jimming Tools",
+  "permissions": ["clipboard"],
+  "httpAllow": [],
+  "window": { "width": 620, "height": 600, "minWidth": 520, "minHeight": 480, "resizable": true },
+  "permissionReasons": {
+    "clipboard": "复制时间戳与日期时间结果"
+  }
+}

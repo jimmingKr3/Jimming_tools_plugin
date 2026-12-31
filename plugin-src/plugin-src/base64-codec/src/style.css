@@ -1,0 +1,59 @@
+.b64-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 16px 20px 18px;
+}
+
+.b64-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.b64-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.b64-label {
+  color: var(--p-muted);
+  font-size: 12px;
+}
+
+.b64-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.b64-text {
+  flex: 1;
+  min-height: 90px;
+  font-family: var(--p-mono);
+  font-size: 12.5px;
+}
+
+.b64-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.b64-spacer {
+  flex: 1;
+}
+
+.b64-error {
+  padding: 8px 10px;
+  border: 1px solid var(--p-danger-border);
+  border-radius: 8px;
+  background: var(--p-danger-bg);
+  color: var(--p-danger);
+  font-size: 12px;
+}

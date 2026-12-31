@@ -1,0 +1,14 @@
+{
+  "manifestVersion": 1,
+  "id": "base64-codec",
+  "name": "Base64 编解码",
+  "version": "1.0.0",
+  "keyword": "b64",
+  "entry": "index.html",
+  "description": "UTF-8 文本与 Base64 互转，支持一键复制与交换",
+  "author": "Jimming Tools 市场",
+  "permissions": ["clipboard"],
+  "httpAllow": [],
+  "window": { "width": 640, "height": 560, "minWidth": 500, "minHeight": 440, "resizable": true },
+  "permissionReasons": { "clipboard": "从剪贴板粘贴与复制转换结果" }
+}

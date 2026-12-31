@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "name": "Jimming Tools 插件市场",
+  "plugins": [
+    {
+      "id": "builtin-qrcode",
+      "name": "二维码工具",
+      "version": "1.0.0",
+      "description": "生成二维码，识别图片 / 剪贴板中的二维码",
+      "author": "Jimming Tools",
+      "keyword": "qr",
+      "permissions": [
+        "clipboard",
+        "storage",
+        "files",
+        "openExternal"
+      ],
+      "default": true,
+      "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
+      "sha256": "b541df7fa336bd283cf09a889d30dbf1faca000e1d9927922cde5c7e3b5f71af",
+      "size": 487056,
+      "tags": [
+        "二维码",
+        "工具",
+        "离线"
+      ]
+    },
+    {
+      "id": "builtin-timestamp",
+      "name": "时间戳转换",
+      "version": "1.0.0",
+      "description": "Unix 时间戳与日期时间互转",
+      "author": "Jimming Tools",
+      "keyword": "ts",
+      "permissions": [
+        "clipboard"
+      ],
+      "default": true,
+      "downloadUrl": "plugins/builtin-timestamp-1.0.0.zip",
+      "sha256": "9f4b9e4597c2b192d236b84e03277882b12f4998ab4797d804c1a81ebf983b3a",
+      "size": 34237,
+      "tags": [
+        "时间戳",
+        "开发",
+        "转换"
+      ]
+    },
+    {
+      "id": "json-editor",
+      "name": "JSON 编辑器",
+      "version": "1.0.0",
+      "description": "格式化、压缩、校验并定位错误行列，支持大整数与文件读写",
+      "author": "Jimming Tools",
+      "keyword": "json",
+      "permissions": [
+        "clipboard",
+        "storage",
+        "files"
+      ],
+      "default": true,
+      "downloadUrl": "plugins/json-editor-1.0.0.zip",
+      "sha256": "cf36a3a0eef32ee74b6bedffc5b20d4d3947b607daf00685ef1e72ba667a760d",
+      "size": 187339,
+      "tags": [
+        "JSON",
+        "开发",
+        "编辑器"
+      ]
+    },
+    {
+      "id": "uuid-gen",
+      "name": "UUID 生成器",
+      "version": "1.0.0",
+      "description": "批量生成 UUID v4，可切换大写与连字符并一键复制",
+      "author": "Jimming Tools 市场",
+      "keyword": "uuid",
+      "permissions": [
+        "clipboard"
+      ],
+      "downloadUrl": "plugins/uuid-gen-1.0.0.zip",
+      "sha256": "a976791018965bcb2a698ce986a30fb554ef97b3ad2baf978a9ae7a77451c341",
+      "size": 32182,
+      "tags": [
+        "UUID",
+        "开发",
+        "生成器"
+      ]
+    },
+    {
+      "id": "base64-codec",
+      "name": "Base64 编解码",
+      "version": "1.0.0",
+      "description": "UTF-8 文本与 Base64 互转，支持一键复制与交换",
+      "author": "Jimming Tools 市场",
+      "keyword": "b64",
+      "permissions": [
+        "clipboard"
+      ],
+      "downloadUrl": "plugins/base64-codec-1.0.0.zip",
+      "sha256": "a1f0ea704c5ea6b41fe22afab689b39ea231fa38720bab82af4a22f819fc6b68",
+      "size": 32780,
+      "tags": [
+        "Base64",
+        "编码",
+        "开发"
+      ]
+    }
+  ]
+}

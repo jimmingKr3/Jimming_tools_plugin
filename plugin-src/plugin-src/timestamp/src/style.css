@@ -1,0 +1,134 @@
+.ts-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 16px 20px 18px;
+  overflow-y: auto;
+}
+
+.ts-now {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--p-accent-soft);
+  border-color: var(--p-accent-border);
+}
+
+.ts-label {
+  font-size: 11.5px;
+}
+
+.ts-now-main {
+  min-width: 0;
+}
+
+.ts-now-value {
+  margin-top: 2px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--p-text);
+}
+
+.ts-now-sub {
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.ts-now-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.ts-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+}
+
+.ts-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ts-title {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.ts-desc {
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.ts-input {
+  height: 36px;
+  font-size: 14px;
+}
+
+.ts-date-input {
+  height: 36px;
+  width: 240px;
+}
+
+.ts-error {
+  padding: 8px 10px;
+  border: 1px solid var(--p-danger-border);
+  border-radius: 8px;
+  background: var(--p-danger-bg);
+  color: var(--p-danger);
+  font-size: 12px;
+}
+
+.ts-empty {
+  padding: 6px 0;
+  font-size: 12px;
+}
+
+.ts-result {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ts-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  padding: 3px 0;
+  border-top: 1px solid var(--p-border);
+}
+
+.ts-row:first-child {
+  border-top: none;
+}
+
+.ts-row-label {
+  flex-shrink: 0;
+  width: 92px;
+  font-size: 12px;
+}
+
+.ts-row-value {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--p-text);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  user-select: text;
+}
+
+.ts-row .p-btn {
+  flex-shrink: 0;
+}

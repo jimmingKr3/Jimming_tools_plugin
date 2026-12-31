@@ -1,0 +1,47 @@
+# Jimming Tools 插件仓库
+
+主程序仓库：[jimmingKr3/Jimming_tools](https://github.com/jimmingKr3/Jimming_tools)。
+
+本仓库独立承载 Jimming Tools 的插件代码与插件市场发布物，主程序安装包不再内置任何插件：
+
+- `plugin-src/`：全部插件源码（Vue 3 + Vite）
+  - `builtin-qrcode`（二维码工具，关键词 `qr`）
+  - `builtin-timestamp`（时间戳转换，关键词 `ts`）
+  - `json-editor`（JSON 编辑器，关键词 `json`）
+  - `uuid-gen`（UUID 生成器，关键词 `uuid`）
+  - `base64-codec`（Base64 编解码，关键词 `b64`）
+  - `shared/`：插件公共样式与 `window.jt` 类型封装
+- `scripts/build-plugins.mjs`：构建全部插件 → 打包 zip → 生成 `marketplace/catalog.json`
+- `scripts/create-plugin.mjs`：生成无需构建的原生 HTML/JS 插件脚手架
+- `marketplace/`：对外发布的插件市场目录
+  - `catalog.json`：市场目录（`downloadUrl` 为相对路径，相对目录地址解析）
+  - `plugins/<id>-<version>.zip`：插件压缩包
+
+## 默认安装插件
+
+`scripts/build-plugins.mjs` 中的 `DEFAULT_PLUGINS` 标记默认安装插件（`builtin-qrcode`、`builtin-timestamp`、`json-editor`），构建时会在 `catalog.json` 对应条目写入 `"default": true`。
+
+主程序首次启动（以及升级后）会：
+
+1. 拉取默认市场目录 `https://raw.githubusercontent.com/jimmingKr3/Jimming_tools_plugin/main/marketplace/catalog.json`；
+2. 读取 `default: true` 的条目；
+3. 对尚未安装或版本较旧的默认插件下载 zip，校验大小与 `sha256` 后安装到用户插件目录 `%APPDATA%/JimmingTools/plugins/<id>/`；
+4. 用户主动卸载过的默认插件不会自动重装，可在管理窗口「插件 → 已安装 → 恢复默认」从市场重新拉取安装。
+
+市场缓存不可用（离线）时，主程序沿用上次拉取并缓存的默认插件元数据，已安装插件可正常使用。
+
+## 开发与发布
+
+```bash
+npm install
+npm run build          # 构建全部插件，输出 dist-plugins/ 与 marketplace/
+npm run new:plugin -- my-plugin [keyword]   # 可选的独立插件脚手架（输出到 plugins-dev/）
+```
+
+发布流程：
+
+1. 修改 `plugin-src/` 下插件源码（版本号在各自 `manifest.json`）；
+2. 执行 `npm run build` 重新生成 `marketplace/catalog.json` 与 `marketplace/plugins/*.zip`；
+3. 提交并推送 `marketplace/` 到 `main` 分支（GitHub raw 直接提供目录与 zip 下载），主程序刷新市场或下次启动即可获取更新。
+
+本地调试时可在主程序里把市场地址填成本仓库的 `marketplace/catalog.json` 绝对路径，或设置环境变量 `JT_MARKETPLACE_URL` 指向该文件。
