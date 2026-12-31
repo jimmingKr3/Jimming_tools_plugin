@@ -35,6 +35,7 @@
 
 ```bash
 npm install
+npm run dev:demo       # 独立运行 demo 插件（浏览器 + 模拟 window.jt，不需要主程序）
 npm run build          # 构建全部插件，输出 dist-plugins/ 与 marketplace/
 npm run new:plugin -- my-plugin [keyword]   # 可选的独立插件脚手架（输出到 plugins-dev/）
 ```
@@ -43,6 +44,7 @@ npm run new:plugin -- my-plugin [keyword]   # 可选的独立插件脚手架（�
 
 `plugin-src/demo/` 是一个最小可运行示例（Vue 3 + Vite + `window.jt`），已包含在构建与插件市场中：
 
+- **独立调试**：执行 `npm run dev:demo` 会在浏览器打开 `http://localhost:5199/dev.html`，自带 `window.jt` 模拟宿主（localStorage 存储 / 浏览器剪贴板 / Notification / 主题切换），支持热更新，无需启动主程序；
 - 复制 `plugin-src/demo` 为新的插件目录（如 `plugin-src/my-plugin`）；
 - 修改 `manifest.json` 的 `id`（必须与目录名一致）、`name`、`keyword`、`permissions` 与 `window`；
 - 修改 `src/App.vue` 与 `src/style.css`；
