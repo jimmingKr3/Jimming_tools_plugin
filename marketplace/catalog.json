@@ -129,27 +129,6 @@
         "编码",
         "开发"
       ]
-    },
-    {
-      "id": "demo-plugin",
-      "name": "插件开发示例",
-      "version": "1.0.0",
-      "description": "最小可运行插件开发示例：演示启动参数、插件存储、剪贴板与系统通知",
-      "author": "Jimming Tools",
-      "keyword": "demo",
-      "permissions": [
-        "clipboard",
-        "storage",
-        "notify"
-      ],
-      "downloadUrl": "plugins/demo-plugin-1.0.0.zip",
-      "sha256": "7de01a0e64634d0843b023bfa7d2668dea141969021eb33a372e7224132bacc2",
-      "size": 32893,
-      "tags": [
-        "示例",
-        "开发",
-        "模板"
-      ]
     }
   ]
 }
