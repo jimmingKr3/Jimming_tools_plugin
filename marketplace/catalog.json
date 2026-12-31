@@ -17,7 +17,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
-      "sha256": "aa774bccff9edd186d88ef151d668ebabb128cc5b65a0518519ea1674a0641eb",
+      "sha256": "fa99c0e7f34fbc11110a9ee858911f37f4bb18060382ef88a690c9bb492dd11f",
       "size": 487056,
       "tags": [
         "二维码",
@@ -37,7 +37,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-timestamp-1.0.0.zip",
-      "sha256": "e108dce91522e617aecf1cad9417b02046c338dbbdbbfc66abcb3236d2e5fd05",
+      "sha256": "b85f4bd945b2dfea291a99132a269880a48d0426eb2331433e021a2b6262e6b7",
       "size": 34237,
       "tags": [
         "时间戳",
@@ -59,7 +59,7 @@
       ],
       "default": true,
       "downloadUrl": "plugins/json-editor-1.0.0.zip",
-      "sha256": "1c6bc42b61e0a6fdb2ea78e76f215a71eeb6e25405b31f51e417762552287e8e",
+      "sha256": "313b695ae5da5a7ad878780ec4ca9c9308369a88349fb261d1b6dc4faba4d6a9",
       "size": 187339,
       "tags": [
         "JSON",
@@ -78,7 +78,7 @@
         "clipboard"
       ],
       "downloadUrl": "plugins/uuid-gen-1.0.0.zip",
-      "sha256": "7a8f674ceb0016ff892c200d21ec04c873ca208429b353316b8ccd27c60c72c1",
+      "sha256": "b77778fb31867bc72b4084e9cff01f38fd8d34eb098ead1eb7f47209438f2dc0",
       "size": 32182,
       "tags": [
         "UUID",
@@ -97,12 +97,33 @@
         "clipboard"
       ],
       "downloadUrl": "plugins/base64-codec-1.0.0.zip",
-      "sha256": "0ec18673cae51f22a090afc8ce29598bbb4f4fc79ac0ceb3d5a482cb592f2181",
+      "sha256": "020d4d6a65ba0138b11d8b66fdf48ce878c93b56631b44ab2c0ff683c703beed",
       "size": 32780,
       "tags": [
         "Base64",
         "编码",
         "开发"
+      ]
+    },
+    {
+      "id": "demo-plugin",
+      "name": "插件开发示例",
+      "version": "1.0.0",
+      "description": "最小可运行插件开发示例：演示启动参数、插件存储、剪贴板与系统通知",
+      "author": "Jimming Tools",
+      "keyword": "demo",
+      "permissions": [
+        "clipboard",
+        "storage",
+        "notify"
+      ],
+      "downloadUrl": "plugins/demo-plugin-1.0.0.zip",
+      "sha256": "7de01a0e64634d0843b023bfa7d2668dea141969021eb33a372e7224132bacc2",
+      "size": 32893,
+      "tags": [
+        "示例",
+        "开发",
+        "模板"
       ]
     }
   ]

@@ -10,6 +10,7 @@
   - `json-editor`（JSON 编辑器，关键词 `json`）
   - `uuid-gen`（UUID 生成器，关键词 `uuid`）
   - `base64-codec`（Base64 编解码，关键词 `b64`）
+  - `demo-plugin`（最小可运行插件开发示例，关键词 `demo`，见 `plugin-src/demo/README.md`）
   - `shared/`：插件公共样式与 `window.jt` 类型封装
 - `scripts/build-plugins.mjs`：构建全部插件 → 打包 zip → 生成 `marketplace/catalog.json`
 - `scripts/create-plugin.mjs`：生成无需构建的原生 HTML/JS 插件脚手架
@@ -37,6 +38,16 @@ npm install
 npm run build          # 构建全部插件，输出 dist-plugins/ 与 marketplace/
 npm run new:plugin -- my-plugin [keyword]   # 可选的独立插件脚手架（输出到 plugins-dev/）
 ```
+
+### 从 demo 开始开发插件
+
+`plugin-src/demo/` 是一个最小可运行示例（Vue 3 + Vite + `window.jt`），已包含在构建与插件市场中：
+
+- 复制 `plugin-src/demo` 为新的插件目录（如 `plugin-src/my-plugin`）；
+- 修改 `manifest.json` 的 `id`（必须与目录名一致）、`name`、`keyword`、`permissions` 与 `window`；
+- 修改 `src/App.vue` 与 `src/style.css`；
+- 执行 `npm run build`，把 `dist-plugins/<id>/` 复制到用户插件目录或在管理窗口导入 `marketplace/plugins/<id>-<version>.zip`；
+- 启动器输入新关键词回车即可调试。更详细的 API 与步骤见 [`plugin-src/demo/README.md`](plugin-src/demo/README.md)。
 
 发布流程：
 

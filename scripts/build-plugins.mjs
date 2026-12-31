@@ -23,17 +23,20 @@ const srcRoot = join(root, 'plugin-src')
 const distRoot = join(root, 'dist-plugins')
 const marketOut = join(root, 'marketplace')
 const marketPluginsOut = join(marketOut, 'plugins')
+/** 固定 zip 内文件时间，保证同一份源码重复构建得到相同 sha256，便于增量提交与校验 */
+const FIXED_ZIP_MTIME = new Date('2026-01-01T00:00:00Z')
 
 /** 默认安装（主程序首次启动自动拉取安装）的插件 id */
 const DEFAULT_PLUGINS = new Set(['builtin-qrcode', 'builtin-timestamp', 'json-editor'])
 /** 市场目录里的展示顺序与标签 */
-const MARKET_ORDER = ['builtin-qrcode', 'builtin-timestamp', 'json-editor', 'uuid-gen', 'base64-codec']
+const MARKET_ORDER = ['builtin-qrcode', 'builtin-timestamp', 'json-editor', 'uuid-gen', 'base64-codec', 'demo-plugin']
 const MARKET_TAGS = {
   'builtin-qrcode': ['二维码', '工具', '离线'],
   'builtin-timestamp': ['时间戳', '开发', '转换'],
   'json-editor': ['JSON', '开发', '编辑器'],
   'uuid-gen': ['UUID', '开发', '生成器'],
-  'base64-codec': ['Base64', '编码', '开发']
+  'base64-codec': ['Base64', '编码', '开发'],
+  'demo-plugin': ['示例', '开发', '模板']
 }
 
 function readManifest(pluginDir) {
@@ -110,7 +113,7 @@ const catalogItems = []
 for (const { manifest, outDir } of built) {
   const files = collectFiles(outDir)
   const tree = {}
-  for (const [rel, bytes] of files) tree[rel] = bytes
+  for (const [rel, bytes] of files) tree[rel] = [bytes, { mtime: FIXED_ZIP_MTIME }]
   const zipBytes = zipSync(tree, { level: 6 })
   const zipName = `${manifest.id}-${manifest.version}.zip`
   writeFileSync(join(marketPluginsOut, zipName), zipBytes)

@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "id": "demo-plugin",
+  "name": "插件开发示例",
+  "version": "1.0.0",
+  "keyword": "demo",
+  "entry": "index.html",
+  "description": "最小可运行插件开发示例：演示启动参数、插件存储、剪贴板与系统通知",
+  "author": "Jimming Tools",
+  "permissions": ["clipboard", "storage", "notify"],
+  "httpAllow": [],
+  "window": { "width": 640, "height": 520, "minWidth": 520, "minHeight": 420, "resizable": true },
+  "permissionReasons": {
+    "clipboard": "复制示例文本到剪贴板",
+    "storage": "记住点击次数与问候语",
+    "notify": "发送系统通知"
+  }
+}
