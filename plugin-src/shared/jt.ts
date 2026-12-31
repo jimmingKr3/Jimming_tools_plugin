@@ -26,6 +26,11 @@ export interface JtSaveResult {
   path?: string
 }
 
+export interface JtOcrResult {
+  text: string
+  lines: string[]
+}
+
 export interface JtFileFilter {
   name: string
   extensions: string[]
@@ -85,7 +90,7 @@ export interface JtPluginApi {
     region(): Promise<string>
   }
   ocr: {
-    recognize(dataUrl: string): Promise<unknown>
+    recognize(dataUrl: string): Promise<JtOcrResult>
   }
 }
 

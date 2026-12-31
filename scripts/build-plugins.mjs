@@ -27,11 +27,12 @@ const marketPluginsOut = join(marketOut, 'plugins')
 const FIXED_ZIP_MTIME = new Date('2026-01-01T00:00:00Z')
 
 /** 默认安装（主程序首次启动自动拉取安装）的插件 id */
-const DEFAULT_PLUGINS = new Set(['builtin-qrcode', 'builtin-timestamp', 'json-editor'])
+const DEFAULT_PLUGINS = new Set(['builtin-qrcode', 'builtin-ocr', 'builtin-timestamp', 'json-editor'])
 /** 市场目录里的展示顺序与标签 */
-const MARKET_ORDER = ['builtin-qrcode', 'builtin-timestamp', 'json-editor', 'uuid-gen', 'base64-codec', 'demo-plugin']
+const MARKET_ORDER = ['builtin-qrcode', 'builtin-ocr', 'builtin-timestamp', 'json-editor', 'uuid-gen', 'base64-codec', 'demo-plugin']
 const MARKET_TAGS = {
-  'builtin-qrcode': ['二维码', '工具', '离线'],
+  'builtin-qrcode': ['二维码', '图片', '识图', '离线'],
+  'builtin-ocr': ['OCR', '文字识别', '图片', '截图'],
   'builtin-timestamp': ['时间戳', '开发', '转换'],
   'json-editor': ['JSON', '开发', '编辑器'],
   'uuid-gen': ['UUID', '开发', '生成器'],

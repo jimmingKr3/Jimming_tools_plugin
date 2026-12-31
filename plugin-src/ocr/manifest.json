@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "builtin-ocr",
+  "name": "截图识字",
+  "version": "1.0.0",
+  "keyword": "ocr",
+  "tags": ["OCR", "文字识别", "图片", "截图"],
+  "entry": "index.html",
+  "description": "框选屏幕区域或粘贴图片，离线识别中英文文字",
+  "author": "Jimming Tools",
+  "permissions": ["clipboard", "capture", "ocr"],
+  "httpAllow": [],
+  "window": { "width": 720, "height": 640, "minWidth": 560, "minHeight": 500, "resizable": true },
+  "permissionReasons": {
+    "clipboard": "读取剪贴板图片进行识别、复制识别出的文字",
+    "capture": "框选屏幕区域截图并识别",
+    "ocr": "调用系统本地 OCR 引擎识别图片文字"
+  }
+}

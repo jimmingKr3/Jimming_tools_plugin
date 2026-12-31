@@ -13,16 +13,41 @@
         "clipboard",
         "storage",
         "files",
+        "capture",
         "openExternal"
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
-      "sha256": "fa99c0e7f34fbc11110a9ee858911f37f4bb18060382ef88a690c9bb492dd11f",
-      "size": 487056,
+      "sha256": "171976911e1f57120c24bd0181641bd03b229e086af33dc6e4bd9610f43e9354",
+      "size": 487090,
       "tags": [
         "二维码",
-        "工具",
+        "图片",
+        "识图",
         "离线"
+      ]
+    },
+    {
+      "id": "builtin-ocr",
+      "name": "截图识字",
+      "version": "1.0.0",
+      "description": "框选屏幕区域或粘贴图片，离线识别中英文文字",
+      "author": "Jimming Tools",
+      "keyword": "ocr",
+      "permissions": [
+        "clipboard",
+        "capture",
+        "ocr"
+      ],
+      "default": true,
+      "downloadUrl": "plugins/builtin-ocr-1.0.0.zip",
+      "sha256": "237a431202b7170fbce0102ae5ec7da070cf056183d45c4a4068e2913475f912",
+      "size": 33674,
+      "tags": [
+        "OCR",
+        "文字识别",
+        "图片",
+        "截图"
       ]
     },
     {

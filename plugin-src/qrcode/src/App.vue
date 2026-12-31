@@ -222,6 +222,17 @@ async function recognizeFromClipboard(): Promise<void> {
   }
 }
 
+async function captureAndRecognize(): Promise<void> {
+  try {
+    const dataUrl = await api.capture.region()
+    if (!dataUrl) return
+    await decodeImage(dataUrl, '框选截图')
+  } catch (error) {
+    status.value = 'error'
+    errorMsg.value = `截图失败：${errorMessage(error)}`
+  }
+}
+
 async function chooseImage(): Promise<void> {
   try {
     const result = await api.dialog.openFile({
@@ -438,15 +449,7 @@ watch([genText, ecLevel], () => {
             粘贴剪贴板图片
           </button>
           <button type="button" class="p-btn" data-rec-file @click="chooseImage">选择图片…</button>
-          <button
-            type="button"
-            class="p-btn"
-            disabled
-            title="框选截图服务将在 M3.5 提供"
-            data-rec-capture
-          >
-            截图识别（M3.5）
-          </button>
+          <button type="button" class="p-btn" data-rec-capture @click="captureAndRecognize">截图识别</button>
         </div>
         <div class="rec-drop-hint p-muted">
           在本页按 Ctrl+V 粘贴截图，或把图片拖到这里；图片只在内存中处理，不落盘、不上传

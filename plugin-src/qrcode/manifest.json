@@ -7,13 +7,14 @@
   "entry": "index.html",
   "description": "生成二维码，识别图片 / 剪贴板中的二维码",
   "author": "Jimming Tools",
-  "permissions": ["clipboard", "storage", "files", "openExternal"],
+  "permissions": ["clipboard", "storage", "files", "capture", "openExternal"],
   "httpAllow": [],
   "window": { "width": 760, "height": 700, "minWidth": 620, "minHeight": 580, "resizable": true },
   "permissionReasons": {
     "clipboard": "复制二维码图片到剪贴板、读取剪贴板图片进行识别",
     "storage": "记住上次选择的纠错级别",
     "files": "选择图片进行识别、保存二维码 PNG",
+    "capture": "框选屏幕区域截图并识别二维码",
     "openExternal": "打开识别出的 http(s) 链接"
   }
 }
