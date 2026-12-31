@@ -2,7 +2,7 @@
   "manifestVersion": 1,
   "id": "builtin-qrcode",
   "name": "二维码工具",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keyword": "qr",
   "entry": "index.html",
   "description": "生成二维码，识别图片 / 剪贴板中的二维码",

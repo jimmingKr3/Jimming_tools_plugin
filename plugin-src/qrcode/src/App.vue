@@ -448,14 +448,20 @@ watch([genText, ecLevel], () => {
         @drop="onDrop"
       >
         <div class="rec-drop-actions">
-          <button type="button" class="p-btn p-btn-primary" data-rec-clipboard @click="recognizeFromClipboard">
-            粘贴剪贴板图片
-          </button>
-          <button type="button" class="p-btn" data-rec-file @click="chooseImage">选择图片…</button>
+          <button type="button" class="p-btn p-btn-primary" data-rec-file @click="chooseImage">选择图片…</button>
           <button type="button" class="p-btn" data-rec-capture @click="captureAndRecognize">截图识别</button>
         </div>
+        <!-- 主程序「图片识别打开插件」会按 data-rec-clipboard 自动触发识别，保留隐藏钩子 -->
+        <button
+          type="button"
+          class="rec-clipboard-hook"
+          data-rec-clipboard
+          aria-hidden="true"
+          tabindex="-1"
+          @click="recognizeFromClipboard"
+        ></button>
         <div class="rec-drop-hint p-muted">
-          在本页按 Ctrl+V 粘贴截图，或把图片拖到这里；图片只在内存中处理，不落盘、不上传
+          在本页按 Ctrl+V 粘贴图片，或把图片拖到这里；图片只在内存中处理，不落盘、不上传
         </div>
       </div>
 

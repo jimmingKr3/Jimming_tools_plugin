@@ -5,7 +5,7 @@
     {
       "id": "builtin-qrcode",
       "name": "二维码工具",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "生成二维码，识别图片 / 剪贴板中的二维码",
       "author": "Jimming Tools",
       "keyword": "qr",
@@ -17,9 +17,9 @@
         "openExternal"
       ],
       "default": true,
-      "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
-      "sha256": "db1a2f02773296ff41de747820d22c515a7edc4e369a51a9ee506e67c0ed0877",
-      "size": 487315,
+      "downloadUrl": "plugins/builtin-qrcode-1.0.1.zip",
+      "sha256": "958ed51bd4c040f92e542571138e723fb09157a3194c25df54922a34c35aa54f",
+      "size": 487421,
       "tags": [
         "二维码",
         "图片",

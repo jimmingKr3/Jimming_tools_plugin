@@ -202,6 +202,10 @@
   gap: 8px;
 }
 
+.rec-clipboard-hook {
+  display: none;
+}
+
 .rec-drop-hint {
   font-size: 12px;
   text-align: center;
