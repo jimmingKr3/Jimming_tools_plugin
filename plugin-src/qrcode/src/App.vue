@@ -24,6 +24,7 @@ let renderSeq = 0
 const status = ref<RecogStatus>('idle')
 const errorMsg = ref('')
 const sourceLabel = ref('')
+const sourceImage = ref('')
 const results = ref<{ text: string }[]>([])
 const dropActive = ref(false)
 const recognizing = computed(() => status.value === 'decoding')
@@ -181,6 +182,7 @@ async function prepareImageBytes(dataUrl: string): Promise<Uint8Array> {
 async function decodeImage(dataUrl: string, source: string): Promise<void> {
   const seq = ++decodeSeq
   sourceLabel.value = source
+  sourceImage.value = dataUrl
   status.value = 'decoding'
   errorMsg.value = ''
   results.value = []
@@ -313,6 +315,7 @@ function clearResults(): void {
   status.value = 'idle'
   errorMsg.value = ''
   sourceLabel.value = ''
+  sourceImage.value = ''
 }
 
 function onWindowPaste(event: ClipboardEvent): void {
@@ -454,6 +457,13 @@ watch([genText, ecLevel], () => {
         <div class="rec-drop-hint p-muted">
           在本页按 Ctrl+V 粘贴截图，或把图片拖到这里；图片只在内存中处理，不落盘、不上传
         </div>
+      </div>
+
+      <div v-if="sourceImage" class="rec-preview" data-rec-preview>
+        <div class="rec-preview-head p-muted">
+          <span>识别图片 · {{ sourceLabel }}</span>
+        </div>
+        <img class="rec-preview-img" :src="sourceImage" :alt="`识别图片：${sourceLabel}`" />
       </div>
 
       <div v-if="status === 'decoding'" class="rec-state" data-rec-state="decoding">

@@ -18,8 +18,8 @@
       ],
       "default": true,
       "downloadUrl": "plugins/builtin-qrcode-1.0.0.zip",
-      "sha256": "171976911e1f57120c24bd0181641bd03b229e086af33dc6e4bd9610f43e9354",
-      "size": 487090,
+      "sha256": "db1a2f02773296ff41de747820d22c515a7edc4e369a51a9ee506e67c0ed0877",
+      "size": 487315,
       "tags": [
         "二维码",
         "图片",
